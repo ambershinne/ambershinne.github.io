@@ -193,3 +193,6 @@ a{color:var(--ink)}a:hover{color:#3A4560}
 
 /* "#top" links (logo, Back to top) land at the very top, not under the sticky header */
 #top{scroll-margin-top:100vh}
+
+/* Text selection: logo light blue, site-wide */
+::selection{background:#9FD3F7;color:#141B2D}

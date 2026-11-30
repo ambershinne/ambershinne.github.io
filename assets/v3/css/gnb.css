@@ -34,3 +34,6 @@
 @keyframes gnbRise{from{opacity:0;transform:translateY(8px)}}
 /* Case study body: wider shell (was 1100), content max stays 800 */
 @media (min-width:1025px){.case-shell{max-width:1200px}}
+
+/* Text selection: logo light blue, site-wide */
+::selection{background:#9FD3F7;color:#141B2D}
