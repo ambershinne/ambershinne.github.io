@@ -112,10 +112,6 @@ main p{max-width:100% !important;width:auto !important}
 .bpgrid>.sheet{flex:0 0 82%;scroll-snap-align:start;padding:14px 16px 18px !important;gap:12px !important}
 .bpgrid>.sheet h3{font-size:16px !important}
 .bpgrid>.sheet p{font-size:14px !important}
-#work .tabs{display:flex !important;overflow-x:auto;scroll-snap-type:x proximity}
-#work .tcell{flex:0 0 auto;border-top:0 !important;border-left:0 !important}
-#work .tcell+.tcell{border-left:1px solid var(--line) !important}
-#work .tabs .tab .sans{white-space:nowrap}
 .tabs .tab{padding:12px 14px !important}
 .tabs .tab .sans{font-size:14px !important}
 .tic{width:16px;height:16px}
@@ -142,4 +138,25 @@ main>section:first-child p,.ahero p{font-size:15px !important}
 .fcols{padding:28px 0 36px !important;gap:24px !important}
 .fmail{font-size:17px}
 .ph figcaption{display:none}
+}
+
+@media (max-width:640px){
+#work .tabs{display:grid !important;grid-template-columns:1fr 1fr !important;gap:0 !important}
+#work .tcell{border-left:0 !important;border-top:0 !important}
+#work .tcell:nth-child(even){border-left:1px solid var(--line) !important}
+#work .tcell:nth-child(n+3){border-top:1px solid var(--line) !important}
+#approach .shead div.mono{display:none !important}
+#approach .shead{margin-bottom:20px !important}
+.bpgrid{gap:10px !important}
+#approach>.bpgrid{padding-top:0 !important}
+#approach>div:last-child{height:48px !important}
+.sheet>span.mono[aria-hidden]{display:none}
+h2.d{font-size:22px !important;line-height:1.15 !important}
+.ctitle,.bpgrid>.sheet h3,.crow .sans,.erow .sans,.tabs .tab .sans{font-size:14px !important}
+.wdesc p{font-size:15px !important}
+span:has(>img[width="22"]){font-size:14px !important;gap:6px !important}
+img[width="22"][height="22"]{width:16px !important;height:16px !important;margin-right:0 !important;vertical-align:-3px !important}
+header nav>a svg{width:18px;height:18px}
+header nav>a{gap:8px !important}
+header nav>a span.mono{font-size:10px !important}
 }

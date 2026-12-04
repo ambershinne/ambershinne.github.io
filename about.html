@@ -60,7 +60,7 @@
 <div data-dc-group="" style="box-sizing: border-box; display: flex; flex-direction: column; gap: 64px; justify-content: normal; align-items: center"><p style="margin: 0; max-width: 620px; font-size: 16px; line-height: 1.5; color: var(--muted); font-weight: 300; width: 620px">A generalist who does well in ambiguity. I prototype fast in code with AI, and keep human judgment for strategy and what to build first.</p><div class="facts"><span><i style="background: var(--amber)"></i>Based in Berlin</span><span><i style="background: var(--navy)"></i>Designing since 2018</span></div></div>
 
 </div>
-<div class="prow" aria-hidden="true"><sc-for list="{{ photos }}" as="p" hint-placeholder-count="5"><img src="{{ p.img }}" alt=""></sc-for></div>
+<div class="prow" aria-hidden="true"><div class="ptrack"><sc-for list="{{ photosLoop }}" as="p" hint-placeholder-count="10"><img src="{{ p.img }}" alt="" style="aspect-ratio: {{ p.ratio }}"></sc-for></div></div>
 </section>
 <div class="hatch" aria-hidden="true"></div>
 <section id="strengths" class="asec xm">
@@ -170,7 +170,7 @@ class Component extends DCLogic {
     const titles = ['Seoul to Berlin', 'Love sci-fi', 'Old view, new view', 'Half marathons', 'Fashion styling'];
     const ph = photos.map((p, i) => ({ ...p, title: titles[i] }));
     return {
-      photos: ph, ph0: ph[0], ph1: ph[1], ph2: ph[2], ph3: ph[3], ph4: ph[4],
+      photos: ph, photosLoop: ph.concat(ph), ph0: ph[0], ph1: ph[1], ph2: ph[2], ph3: ph[3], ph4: ph[4],
       strengths: strengths.map((s, i) => ({ ...s, cls: i === 0 ? 'hl' : i === 1 ? 'hl hla' : '' })),
       skills: skills.map((g) => ({ ...g, items: g.items.map((it) => ({ ...it, cls: it.h ? 'hl' : '' })) })),
       career, tools,
