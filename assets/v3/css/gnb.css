@@ -1,3 +1,4 @@
+/* NOTE: sizes for the GNB now live in assets/v4/css/gnb.css (loaded after this file). This file keeps case-page spacing and fallbacks. */
 /* GNB for case study pages, 4.0 style (matches index/about) */
 .gnb{position:sticky;top:0;z-index:200;background:transparent;border-bottom:0;font-family:'Poppins',system-ui,sans-serif;transition:background .3s ease}
 .gnb.is-scrolled{background:#FFFFFF}

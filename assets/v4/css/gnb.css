@@ -1,0 +1,49 @@
+/* ===================================================================
+   ambershin.com 4.0 · shared GNB (all pages)
+   Change the numbers in :root below and every page follows:
+   index.html, about.html, work-*.html, winback/index.html
+   =================================================================== */
+:root{
+  --gnb-h:56px;            /* bar height */
+  --gnb-max:1280px;        /* inner max width */
+  --gnb-px:16px;           /* side padding */
+  --gnb-logo:20px;         /* logo icon size */
+  --gnb-brand-font:13px;   /* "AMBER SHIN" */
+  --gnb-brand-track:.18em;
+  --gnb-font:15px;         /* Work / About / Contact */
+  --gnb-btn-py:7px;        /* button padding top/bottom */
+  --gnb-btn-px:14px;       /* button padding left/right */
+  --gnb-gap:4px;           /* space between buttons */
+  --gnb-ink:#111318;
+  --gnb-muted:#7C7C78;
+  --gnb-hover:rgba(17,19,24,.05);
+  --gnb-line:#ECEAE4;
+  --gnb-bg-scrolled:#FFFFFF;
+}
+@media (max-width:640px){
+  :root{--gnb-logo:18px;--gnb-brand-font:10px;--gnb-brand-track:.12em;--gnb-font:14px;--gnb-btn-px:9px}
+}
+
+/* bar */
+.gnb,.site-gnb{position:sticky !important;top:0;z-index:200 !important;border-bottom:0 !important;font-family:'Poppins',system-ui,sans-serif}
+.gnb.is-scrolled{background:var(--gnb-bg-scrolled)}
+.gnb__in,.site-gnb>nav{max-width:var(--gnb-max) !important;margin:0 auto !important;height:var(--gnb-h) !important;padding:0 var(--gnb-px) !important;box-sizing:border-box;display:flex !important;align-items:center !important;justify-content:space-between !important;gap:16px !important}
+
+/* logo */
+.gnb__brand,.site-gnb>nav>a:first-child{display:flex !important;align-items:center !important;gap:10px !important;min-height:0 !important;text-decoration:none;color:var(--gnb-ink)}
+.gnb__brand svg,.site-gnb>nav>a:first-child svg{width:var(--gnb-logo) !important;height:var(--gnb-logo) !important;flex:none}
+.gnb__brand span,.site-gnb>nav>a:first-child span{font-family:'IBM Plex Mono',ui-monospace,monospace;text-transform:uppercase;font-size:var(--gnb-brand-font) !important;font-weight:500;letter-spacing:var(--gnb-brand-track) !important;line-height:1;white-space:nowrap}
+
+/* buttons */
+.gnb__links,.site-gnb>nav>div{display:flex !important;align-items:center !important;gap:var(--gnb-gap) !important}
+.gnb__link,.gnb__cta,.site-gnb .mlink,.site-gnb .gbtn{font-family:'Poppins',system-ui,sans-serif !important;font-size:var(--gnb-font) !important;font-weight:400;line-height:1.5 !important;padding:var(--gnb-btn-py) var(--gnb-btn-px) !important;margin:0 !important;border:0;border-radius:999px;background:transparent;color:var(--gnb-ink) !important;text-decoration:none !important;transition:background .25s}
+.gnb__link:hover,.gnb__cta:hover,.gnb__cwrap[data-open] .gnb__cta,.site-gnb .mlink:hover,.site-gnb .gbtn:hover,.site-gnb .gbtn[aria-expanded="true"],.site-gnb .mlink[aria-current="page"]{background:var(--gnb-hover) !important}
+.gnb__cta,.site-gnb .gbtn{display:inline-flex !important;align-items:center;gap:6px;cursor:pointer}
+.gnb__cta:focus,.site-gnb .gbtn:focus{outline:none}
+.gnb__cta:focus-visible,.site-gnb .gbtn:focus-visible{box-shadow:0 0 0 2px rgba(17,19,24,.12)}
+
+/* contact dropdown */
+.gnb__cmenu,.site-gnb .cmenu{position:absolute;right:0;top:calc(100% + 8px);width:260px;background:#FFFFFF;border:1px solid var(--gnb-line);border-radius:10px;padding:6px;z-index:60;text-align:left;box-shadow:none}
+.gnb__cit,.site-gnb .cmenu a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 14px;border-radius:6px;text-decoration:none;color:var(--gnb-ink);font-size:15px}
+.gnb__cit:hover,.site-gnb .cmenu a:hover{background:#fbfaf6}
+.gnb__cmi,.site-gnb .cmi{font-size:13px;color:var(--gnb-muted)}
