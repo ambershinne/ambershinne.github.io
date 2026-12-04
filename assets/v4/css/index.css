@@ -81,3 +81,65 @@ h2.d{font-family:'Poppins',system-ui,sans-serif;font-weight:300;font-variation-s
 @media (max-width:900px){.bpgrid{grid-template-columns:1fr}.tree{display:none}}
 @media (max-width:900px){.side{display:none}.ftop{grid-template-columns:1fr;gap:28px}.fcols{grid-template-columns:1fr 1fr}.tabs{grid-template-columns:1fr 1fr}.tcell:nth-child(3){border-left:0}.tcell:nth-child(n+3){border-top:1px solid var(--line)}.shead{grid-template-columns:1fr;gap:16px}.wtop{grid-template-columns:1fr;gap:24px}.tabs{grid-template-columns:1fr 1fr !important;gap:0 20px !important}.g3{grid-template-columns:1fr !important}.media{height:auto}.navl{display:none !important}}
 .fnoise{position:relative;overflow:hidden;background:radial-gradient(55% 90% at 100% 0%,color-mix(in srgb,var(--lilac) 16%,transparent),transparent 70%),radial-gradient(45% 80% at 0% 100%,color-mix(in srgb,var(--amber) 11%,transparent),transparent 70%),var(--ink) !important}.fnoise::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27180%27 height=%27180%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.9%27 numOctaves=%272%27 stitchTiles=%27stitch%27/%3E%3C/filter%3E%3Crect width=%27100%25%27 height=%27100%25%27 filter=%27url(%23n)%27/%3E%3C/svg%3E")}.fnoise>*{position:relative}
+
+@media (max-width:640px){
+header nav{padding-left:16px !important;padding-right:16px !important}
+header nav>a span.mono{font-size:11px !important;letter-spacing:.12em !important;white-space:nowrap}
+header .mlink,header .gbtn{padding:7px 9px;font-size:14px}
+.abar{font-size:12px !important;padding-left:16px !important;padding-right:16px !important}
+main>section,#work,#gallery,.asec,.ahero,#approach>div,.bpgrid,footer>div{padding-left:16px !important;padding-right:16px !important}
+main>section:first-child,.ahero{padding-top:64px !important;padding-bottom:72px !important}
+#work,#gallery,.asec{padding-top:64px !important;padding-bottom:64px !important}
+#approach>div{padding-top:64px !important}
+h1.d{font-size:34px !important;line-height:1.05 !important}
+h2.d{font-size:26px !important;line-height:1.12 !important}
+main p{max-width:100% !important;width:auto !important}
+.sdeco{display:none}
+.shead{margin-bottom:28px !important}
+.shead div.mono{display:flex !important;flex-wrap:wrap}
+.tabs .tab{padding:14px !important;gap:8px !important}
+.tabs .tab .sans{font-size:14px !important}
+.wbox .wside{padding:20px !important}
+}
+
+@media (max-width:640px){
+.hscroll,.grid5,.bpgrid,#work .tabs{scrollbar-width:none}
+.grid5::-webkit-scrollbar,.bpgrid::-webkit-scrollbar,#work .tabs::-webkit-scrollbar{display:none}
+.grid5{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.grid5>.cell{flex:0 0 70%;scroll-snap-align:start;border-top:0 !important}
+.grid5>.cell+.cell{border-left:1px solid var(--line) !important}
+.bpgrid{display:flex !important;overflow-x:auto;gap:12px !important;scroll-snap-type:x mandatory;scroll-padding-left:16px;padding-bottom:4px}
+.bpgrid>.sheet{flex:0 0 82%;scroll-snap-align:start;padding:14px 16px 18px !important;gap:12px !important}
+.bpgrid>.sheet h3{font-size:16px !important}
+.bpgrid>.sheet p{font-size:14px !important}
+#work .tabs{display:flex !important;overflow-x:auto;scroll-snap-type:x proximity}
+#work .tcell{flex:0 0 auto;border-top:0 !important;border-left:0 !important}
+#work .tcell+.tcell{border-left:1px solid var(--line) !important}
+#work .tabs .tab .sans{white-space:nowrap}
+.tabs .tab{padding:12px 14px !important}
+.tabs .tab .sans{font-size:14px !important}
+.tic{width:16px;height:16px}
+.wbox .wside{padding:18px 16px 20px !important}
+.wdesc{gap:12px !important}
+.wdesc p{font-size:16px !important;line-height:1.45 !important}
+.wdesc span{font-size:12px !important}
+.btn{height:42px;padding:0 18px;font-size:14px !important}
+main>section:first-child p,.ahero p{font-size:15px !important}
+.facts{font-size:13px;gap:8px 18px}
+.cell{padding:20px 16px 22px !important;gap:8px !important}
+.grid3>.cell{gap:14px !important}
+.ctitle{font-size:16px !important}
+.ctext,.blist li{font-size:14px !important}
+.blist{gap:8px}
+.crow{padding:16px !important;gap:4px !important}
+.crow .sans{font-size:15px !important}
+.chip{margin-top:6px}
+.erow{gap:12px}.elogo{flex-basis:40px;height:40px}
+.trow{grid-template-columns:96px minmax(0,1fr);gap:10px;padding:12px 0}
+.trow span{font-size:13px !important}
+.alink{font-size:14px;justify-self:start}
+.ftop{padding:56px 0 36px !important}
+.fcols{padding:28px 0 36px !important;gap:24px !important}
+.fmail{font-size:17px}
+.ph figcaption{display:none}
+}
