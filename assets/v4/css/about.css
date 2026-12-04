@@ -213,7 +213,7 @@ header nav>a span.mono{font-size:10px !important}
 .ahero>div>span:first-child{order:1}
 .ahero h1{order:2}
 .ahero p{order:3}
-.ahero .prow{order:4;align-self:stretch;margin:12px -16px 4px !important}
+.ahero .prow{order:4;align-self:stretch;margin:28px -16px 4px !important}
 .ahero .facts{order:5}
 .erow{gap:12px}
 .erow span{font-size:12px !important}
