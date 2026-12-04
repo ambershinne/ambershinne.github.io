@@ -49,7 +49,7 @@
 <a href="#contact" class="abar" style="display: block; color: var(--ink); text-align: center; padding: 10px 20px; font-size: 13px; text-decoration: none; padding-bottom: 7px; padding-top: 7px">Open to product design roles in Berlin. <span class="ul" style="color: var(--ink)">Get in touch →</span></a>
 
 <header style="background: {{ hdrBg }}; position: sticky; top: 0; z-index: 40; transition: background .3s ease">
-<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 4px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-right: 16px; padding-left: 16px">
+<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 6px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-right: 16px; padding-left: 16px">
 <a class="brand" href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); min-height: 44px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" style="fill: var(--navy)"></rect><g class="lring" style="transform-origin: 32px 32px"><circle cx="32" cy="32" r="16" fill="none" style="stroke: var(--lilac)" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="88.53 12.00" transform="rotate(-23.51 32 32)"></circle></g><circle cx="43.3" cy="20.7" r="9.6" style="fill: var(--navy)"></circle><circle cx="43.3" cy="20.7" r="7.5" style="fill: var(--amber)"></circle></svg><span class="mono" style="font-size: 13px; font-weight: 500; letter-spacing: .18em">Amber Shin</span></a>
 <div style="display: flex; align-items: center; gap: 4px">
 <a class="mlink" href="#work">Work</a><a class="mlink" href="about.html">About</a>
@@ -163,7 +163,7 @@
 <sc-for list="{{ works }}" as="w" hint-placeholder-count="4">
 <div class="tcell" style="background: {{ w.tabBg }}">
 <span aria-hidden="true" style="position: absolute; left: 0; top: -1px; height: 2px; width: 100%; background: linear-gradient(90deg, var(--amber), var(--lilac)); clip-path: inset(0 calc(100% - {{ w.prog }}) 0 0)"></span>
-<button type="button" class="tab" role="tab" aria-selected="{{ w.cur }}" onClick="{{ w.go }}" style="color: {{ w.col }}; padding-bottom: 22px; padding-top: 22px; padding-right: 22px; padding-left: 22px">
+<button type="button" class="tab" role="tab" aria-selected="{{ w.cur }}" onClick="{{ w.go }}" style="color: {{ w.col }}; padding-bottom: 20px; padding-top: 20px; padding-right: 20px; padding-left: 20px">
 <sc-if value="{{ w.ic_q }}" hint-placeholder-val="{{ false }}"><svg class="tic" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 4h1.4v.8c0 .9.7 1.6 1.6 1.6h3c.9 0 1.6-.7 1.6-1.6V4h1.4A2.5 2.5 0 0 1 19 6.5v12a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 18.5v-12A2.5 2.5 0 0 1 7.5 4Zm3 11.9 5.3-5.3-1.2-1.2-4.1 4.1-1.9-1.9-1.2 1.2 3.1 3.1Z"></path><rect x="9.8" y="2.4" width="4.4" height="3.2" rx="1"></rect></svg></sc-if>
 <sc-if value="{{ w.ic_b }}" hint-placeholder-val="{{ false }}"><svg class="tic" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5.5 4h13A2.5 2.5 0 0 1 21 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-11A2.5 2.5 0 0 1 5.5 4ZM5.5 8.5v9h3.5v-9H5.5Zm5.5 0v3.8h7.5V8.5H11Zm0 5.6v3.4h7.5v-3.4H11Z"></path></svg></sc-if>
 <sc-if value="{{ w.ic_m }}" hint-placeholder-val="{{ false }}"><svg class="tic" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 2h5.6A2.7 2.7 0 0 1 17.5 4.7v14.6a2.7 2.7 0 0 1-2.7 2.7H9.2a2.7 2.7 0 0 1-2.7-2.7V4.7A2.7 2.7 0 0 1 9.2 2Zm1.3 2.3v1.2h3V4.3h-3Zm-.3 14v1.3h3.6v-1.3h-3.6Z"></path></svg></sc-if>
@@ -289,7 +289,7 @@
 <sc-for list="{{ gals }}" as="g" hint-placeholder-count="2">
 <div class="tcell" style="background: {{ g.tabBg }}">
 <span aria-hidden="true" style="position: absolute; left: 0; top: -1px; height: 2px; width: 100%; background: linear-gradient(90deg, var(--amber), var(--lilac)); clip-path: inset(0 calc(100% - {{ g.prog }}) 0 0)"></span>
-<button type="button" class="tab" role="tab" aria-selected="{{ g.cur }}" onClick="{{ g.go }}" style="color: {{ g.col }}; padding-top: 22px; padding-bottom: 22px; padding-right: 22px; padding-left: 22px">
+<button type="button" class="tab" role="tab" aria-selected="{{ g.cur }}" onClick="{{ g.go }}" style="color: {{ g.col }}; padding-top: 20px; padding-bottom: 20px; padding-right: 20px; padding-left: 20px">
 <sc-if value="{{ g.ic_c }}" hint-placeholder-val="{{ false }}"><svg class="tic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 3.5h13A2.5 2.5 0 0 1 21 6v8.5a2.5 2.5 0 0 1-2.5 2.5H11l-4.6 3.6c-.5.4-1.2 0-1.2-.6V17h0A2.5 2.5 0 0 1 3 14.5V6a2.5 2.5 0 0 1 2.5-2.5Z"></path></svg></sc-if>
 <sc-if value="{{ g.ic_r }}" hint-placeholder-val="{{ false }}"><svg class="tic" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 2.5h7.2L19 7.3V19a2.5 2.5 0 0 1-2.5 2.5H7A2.5 2.5 0 0 1 4.5 19V5A2.5 2.5 0 0 1 7 2.5ZM8 17.5h1.8v-4H8v4Zm3.2 0H13v-6.5h-1.8v6.5Zm3.2 0h1.8v-2.5h-1.8v2.5Z"></path></svg></sc-if>
 <span class="sans" style="font-size: 17px; font-weight: 400; line-height: 1.3">{{ g.title }}</span>
