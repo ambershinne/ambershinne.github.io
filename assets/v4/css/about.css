@@ -59,7 +59,7 @@ h2.d{font-family:'Poppins',system-ui,sans-serif;font-weight:300;font-variation-s
 .shead{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:56px}
 .snote{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
 .shead div.mono>span{white-space:nowrap}
-.wtop{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:12px}
+.wtop{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:12px}
 .wside{display:grid}.wdesc{grid-area:1 / 1;display:flex;flex-direction:column;gap:18px;align-items:flex-start;border-top:1px solid var(--line);padding-top:24px;transition:opacity .6s ease}
 .wsplit{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px;align-items:start}
 .tab:hover{color:var(--ink) !important}

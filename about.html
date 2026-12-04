@@ -29,10 +29,10 @@
 <!-- Page markup. {{ ... }} values come from renderVals() in the script below. -->
 <template id="tpl"><div class="outer" style="--bg: {{ cBg }}; --surface: {{ cSurface }}; --mid: {{ cMid }}; --paper: {{ cPaper }}; --ink: {{ cInk }}; --navy: {{ cNavy }}; --amber: {{ cAmber }}; --lilac: {{ cLilac }}; --soft: {{ cSoft }}; --muted: {{ cMuted }}; --line: {{ cLine }}; --draw: {{ cDraw }}; width: 100%; color: var(--ink); font-family: 'Poppins', system-ui, sans-serif">
 
-<a href="#contact" class="abar" style="display: block; color: var(--ink); text-align: center; padding: 10px 20px; font-size: 14px; text-decoration: none">Open to product design roles in Berlin. <span class="ul" style="color: var(--ink)">Get in touch →</span></a>
+<a href="#contact" class="abar" style="display: block; color: var(--ink); text-align: center; padding: 6px 20px; font-size: 13px; text-decoration: none; padding-top: 6px; padding-bottom: 6px">Open to product design roles in Berlin. <span class="ul" style="color: var(--ink)">Get in touch →</span></a>
 
-<header style="background: var(--surface); border-bottom: 1px solid var(--line)">
-<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<header style="background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 40">
+<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 4px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
 <a class="brand" href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); min-height: 44px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" style="fill: var(--navy)"></rect><g class="lring" style="transform-origin: 32px 32px"><circle cx="32" cy="32" r="16" fill="none" style="stroke: var(--lilac)" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="88.53 12.00" transform="rotate(-23.51 32 32)"></circle></g><circle cx="43.3" cy="20.7" r="9.6" style="fill: var(--navy)"></circle><circle cx="43.3" cy="20.7" r="7.5" style="fill: var(--amber)"></circle></svg><span class="mono" style="font-size: 13px; font-weight: 500; letter-spacing: .18em">Amber Shin</span></a>
 <div style="display: flex; align-items: center; gap: 4px">
 <a class="mlink" href="index.html">Work</a><a class="mlink" href="#top" aria-current="page" style="background: rgba(17,19,24,.05)">About</a>
@@ -51,7 +51,7 @@
 </header>
 
 <main id="top" class="frame">
-<section class="ahero" style="padding-bottom: 132px">
+<section class="ahero" style="padding-bottom: 120px; padding-top: 116px">
 <div class="aside l"><figure class="ph tin" style="left: 0; top: 0; width: 210px; animation-delay: .1s"><img src="{{ ph0.img }}" alt="{{ ph0.title }}" style="aspect-ratio: {{ ph0.ratio }}"><figcaption class="mono">{{ ph0.title }}</figcaption><span class="cap">{{ ph0.caption }}</span></figure><figure class="ph" style="left: 124px; top: 236px; width: 136px; animation-delay: .35s"><img src="{{ ph1.img }}" alt="{{ ph1.title }}" style="aspect-ratio: {{ ph1.ratio }}"><figcaption class="mono">{{ ph1.title }}</figcaption><span class="cap">{{ ph1.caption }}</span></figure><figure class="ph" style="left: 0; top: 496px; width: 154px; animation-delay: .6s"><img src="{{ ph4.img }}" alt="{{ ph4.title }}" style="aspect-ratio: {{ ph4.ratio }}"><figcaption class="mono">{{ ph4.title }}</figcaption><span class="cap">{{ ph4.caption }}</span></figure></div>
 <div class="aside r"><figure class="ph" style="right: 0; top: 88px; width: 210px; animation-delay: .25s"><img src="{{ ph2.img }}" alt="{{ ph2.title }}" style="aspect-ratio: {{ ph2.ratio }}"><figcaption class="mono">{{ ph2.title }}</figcaption><span class="cap">{{ ph2.caption }}</span></figure><figure class="ph" style="right: 64px; top: 404px; width: 140px; animation-delay: .5s"><img src="{{ ph3.img }}" alt="{{ ph3.title }}" style="aspect-ratio: {{ ph3.ratio }}"><figcaption class="mono">{{ ph3.title }}</figcaption><span class="cap">{{ ph3.caption }}</span></figure></div>
 <div style="position: relative; max-width: 820px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 32px">

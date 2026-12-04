@@ -46,10 +46,10 @@
 <!-- Page markup. {{ ... }} values come from renderVals() in the script below. -->
 <template id="tpl"><div class="outer" style="--bg: {{ cBg }}; --surface: {{ cSurface }}; --paper: {{ cPaper }}; --ink: {{ cInk }}; --navy: {{ cNavy }}; --amber: {{ cAmber }}; --lilac: {{ cLilac }}; --soft: {{ cSoft }}; --muted: {{ cMuted }}; --line: {{ cLine }}; --draw: {{ cDraw }}; width: 100%; color: var(--ink); font-family: 'Poppins', system-ui, sans-serif">
 
-<a href="#contact" class="abar" style="display: block; color: var(--ink); text-align: center; padding: 10px 20px; font-size: 14px; text-decoration: none">Open to product design roles in Berlin. <span class="ul" style="color: var(--ink)">Get in touch →</span></a>
+<a href="#contact" class="abar" style="display: block; color: var(--ink); text-align: center; padding: 10px 20px; font-size: 13px; text-decoration: none; padding-bottom: 6px; padding-top: 6px">Open to product design roles in Berlin. <span class="ul" style="color: var(--ink)">Get in touch →</span></a>
 
-<header style="background: var(--surface); border-bottom: 1px solid var(--line)">
-<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<header style="background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 40">
+<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 4px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
 <a class="brand" href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); min-height: 44px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" style="fill: var(--navy)"></rect><g class="lring" style="transform-origin: 32px 32px"><circle cx="32" cy="32" r="16" fill="none" style="stroke: var(--lilac)" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="88.53 12.00" transform="rotate(-23.51 32 32)"></circle></g><circle cx="43.3" cy="20.7" r="9.6" style="fill: var(--navy)"></circle><circle cx="43.3" cy="20.7" r="7.5" style="fill: var(--amber)"></circle></svg><span class="mono" style="font-size: 13px; font-weight: 500; letter-spacing: .18em">Amber Shin</span></a>
 <div style="display: flex; align-items: center; gap: 4px">
 <a class="mlink" href="#work">Work</a><a class="mlink" href="about.html">About</a>
@@ -68,7 +68,7 @@
 </header>
 
 <main id="top" class="frame">
-<section style="position: relative; overflow: hidden; background: var(--bg); padding: 120px 32px 132px">
+<section style="position: relative; overflow: hidden; background: var(--bg); padding: 120px 32px 132px; padding-top: 116px; padding-bottom: 120px">
 <div class="side hs hsl" aria-hidden="true" style="position: absolute; left: -64px; top: 56px; width: 460px; height: 640px">
 <figure class="hfig" style="left: 0; top: 0; width: 350px">
 <figcaption class="mono hlab"><span>Fig. A</span><span>B2B SaaS</span></figcaption>
@@ -145,7 +145,7 @@
 </div>
 <div style="position: relative; max-width: 860px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 32px">
 <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 16px; color: var(--muted); text-align: center"><img src="assets/v4/images/emoji-technologist.png" alt="" width="22" height="22" style="display: block; width: 22px; height: 22px">Product designer · Berlin</span>
-<h1 class="d" style="margin: 0; font-size: clamp(40px, 5.2vw, 68px); line-height: 0.97; letter-spacing: -0.04em; font-weight: 300; font-family: Poppins, sans-serif"><span style="color: var(--soft)">I design for what’s</span><br><span style="color: var(--soft)">used </span>once<br><span style="color: var(--soft)">and used </span>all day<span style="color: var(--soft)">.</span></h1>
+<h1 class="d" style="margin: 0; font-size: clamp(40px, 5.2vw, 64px); line-height: 0.97; letter-spacing: -0.04em; font-weight: 300; font-family: Poppins, sans-serif"><span style="color: var(--soft)">I design for what’s</span><br><span style="color: var(--soft)">used </span>once<br><span style="color: var(--soft)">and used </span>all day<span style="color: var(--soft)">.</span></h1>
 <p style="margin: 0; max-width: 620px; font-size: 17px; line-height: 1.5; color: var(--muted); font-weight: 300; font-style: normal; width: 620px">Product designer in Berlin, working across B2B SaaS, mobile and AI prototyping. From hospital back-offices to the screens patients see once.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px">
 <a class="btn" href="#work" style="background: var(--ink); color: #FFFFFF; font-size: 15px">Selected work</a>
