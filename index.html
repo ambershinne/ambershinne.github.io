@@ -350,6 +350,7 @@ class Component extends DCLogic {
     this._io.observe(el);
   }
   componentDidMount() {
+    if (location.hash && location.hash.length > 1) { const id = decodeURIComponent(location.hash.slice(1)); const go = () => { const el = document.getElementById(id); if (el) el.scrollIntoView(); }; requestAnimationFrame(() => requestAnimationFrame(go)); setTimeout(go, 300); }
     this._onScr = () => { const sc = (window.scrollY || 0) > 8; if (sc !== !!this.state.scrolled) this.setState({ scrolled: sc }); };
     window.addEventListener('scroll', this._onScr, { passive: true }); this._onScr();
     const tick = () => { try { this.setState({ time: new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin' }).format(new Date()) }); } catch (e) {} };

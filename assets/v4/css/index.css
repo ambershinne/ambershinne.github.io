@@ -160,3 +160,4 @@ header nav>a svg{width:18px;height:18px}
 header nav>a{gap:8px !important}
 header nav>a span.mono{font-size:10px !important}
 }
+section[id],footer[id]{scroll-margin-top:56px}

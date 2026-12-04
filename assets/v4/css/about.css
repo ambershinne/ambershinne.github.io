@@ -221,3 +221,4 @@ header nav>a span.mono{font-size:10px !important}
 .elogo{flex-basis:36px !important;height:36px !important}
 .elogo img{width:26px !important;height:26px !important}
 }
+section[id],footer[id]{scroll-margin-top:56px}
