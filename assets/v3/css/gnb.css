@@ -1,26 +1,26 @@
-/* New GNB for case study pages (matches index/about) */
-.gnb{position:sticky;top:0;z-index:200;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid #E3E6EB;font-family:'Geist',system-ui,sans-serif}
-.gnb__in{max-width:1280px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.gnb__brand{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:#141B2D}
-.gnb__brand svg{width:20px;height:20px;flex:none}
+/* GNB for case study pages, 4.0 style (matches index/about) */
+.gnb{position:sticky;top:0;z-index:200;background:transparent;border-bottom:0;font-family:'Poppins',system-ui,sans-serif;transition:background .3s ease}
+.gnb.is-scrolled{background:#FFFFFF}
+.gnb__in{max-width:1280px;margin:0 auto;padding:6px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.gnb__brand{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:#111318}
+.gnb__brand svg{width:22px;height:22px;flex:none}
 .gnb__brand span{font-family:'IBM Plex Mono',ui-monospace,monospace;text-transform:uppercase;font-size:13px;font-weight:500;letter-spacing:.18em}
-.gnb__brand .m1,.gnb__brand .m2{transition:transform .5s cubic-bezier(.2,.7,.2,1)}.gnb__brand:hover .m1{transform:translateX(-1.5px)}.gnb__brand:hover .m2{transform:translateX(1.5px)}
 .gnb__links{display:flex;align-items:center;gap:4px}
-.gnb__link{font-size:14px;line-height:1.2;color:#141B2D;text-decoration:none;padding:10px 14px;border-radius:999px;transition:background .25s}
-.gnb__link:hover{background:rgba(17,24,47,.06);color:#141B2D}
-.gnb__link span{color:#5B6475}
-.gnb__cta{font-size:14px;line-height:1.2;color:#FFFFFF;background:#141B2D;text-decoration:none;padding:10px 18px;border-radius:999px;margin-left:4px;transition:transform .25s}
-.gnb__cta:hover{color:#FFFFFF;transform:translateY(-1px)}
-@media (max-width:600px){.gnb__in{gap:8px;padding:10px 16px}.gnb__brand{gap:8px}.gnb__brand svg{width:17px;height:17px}.gnb__brand span{font-size:11px;letter-spacing:.12em;white-space:nowrap}.gnb__cv{display:none}.gnb__link{font-size:13px;padding:8px 9px}.gnb__cta{font-size:13px;padding:8px 12px;margin-left:2px}}
+.gnb__link{font-size:15px;line-height:1.2;color:#111318;text-decoration:none;padding:7px 14px;border-radius:999px;transition:background .25s}
+.gnb__link:hover{background:rgba(17,19,24,.05);color:#111318;text-decoration:none}
+.gnb__link span{color:#7C7C78}
+.gnb__cta{font-size:15px;line-height:1.2;color:#111318;background:transparent;text-decoration:none;padding:7px 14px;border-radius:999px;margin-left:0;transition:background .25s}
+.gnb__cta:hover,.gnb__cwrap[data-open] .gnb__cta{color:#111318;background:rgba(17,19,24,.05)}
+@media (max-width:600px){.gnb__in{gap:8px;padding:6px 16px}.gnb__brand{gap:8px}.gnb__brand svg{width:18px;height:18px}.gnb__brand span{font-size:11px;letter-spacing:.12em;white-space:nowrap}.gnb__cv{display:none}.gnb__link{font-size:14px;padding:7px 9px}.gnb__cta{font-size:14px;padding:7px 10px}}
 /* Top spacing: the old floating nav needed a big gap, the sticky bar does not */
 .case-shell{padding-top:72px}
 .qa-hero{padding-top:40px}
 .wb-hero{padding-top:64px !important}
 @media (max-width:900px){.case-shell{padding-top:48px}.qa-hero{padding-top:24px}.wb-hero{padding-top:40px !important}}
 .gnb__cwrap{position:relative}
-.gnb__cwrap .gnb__cta{display:flex;align-items:center;gap:6px;border:0;cursor:pointer;font-family:inherit;line-height:1.2;padding-right:14px}
+.gnb__cwrap .gnb__cta{display:flex;align-items:center;gap:6px;border:0;cursor:pointer;font-family:inherit;line-height:1.2}
 .gnb__chev{transition:transform .3s}
-.gnb__cmenu{position:absolute;right:0;top:calc(100% + 16px);width:280px;background:#FFFFFF;border:1px solid #E3E6EB;border-radius:16px;box-shadow:0 12px 32px rgba(20,27,45,.10);padding:8px;z-index:60;text-align:left}
+.gnb__cmenu{position:absolute;right:0;top:calc(100% + 16px);width:280px;background:#FFFFFF;border:1px solid #ECEAE4;border-radius:12px;box-shadow:0 12px 32px rgba(17,19,24,.08);padding:8px;z-index:60;text-align:left}
 @media (prefers-reduced-motion:no-preference){.gnb__cmenu{animation:gnbRise .25s cubic-bezier(.2,.7,.2,1)}}
 .gnb__clbl{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#8A93A3;padding:8px 10px 6px}
 .gnb__cit{display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;text-decoration:none;color:#141B2D;transition:background .2s}
@@ -35,5 +35,5 @@
 /* Case study body: wider shell (was 1100), content max stays 800 */
 @media (min-width:1025px){.case-shell{max-width:1200px}}
 
-/* Text selection: logo light blue, site-wide */
-::selection{background:#9FD3F7;color:#141B2D}
+/* Text selection: lilac, site-wide (4.0) */
+::selection{background:#c4b5f4;color:#111318}

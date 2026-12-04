@@ -17,3 +17,10 @@
   });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') set(wrap(), false); });
 })();
+
+/* 4.0: GNB transparent at top, white once the page scrolls */
+(function(){
+  function upd(){ var g = document.querySelector('.gnb'); if (g) g.classList.toggle('is-scrolled', (window.scrollY || 0) > 8); }
+  window.addEventListener('scroll', upd, { passive: true });
+  document.addEventListener('DOMContentLoaded', upd); upd();
+})();
