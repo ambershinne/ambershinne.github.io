@@ -29,10 +29,10 @@
 <!-- Page markup. {{ ... }} values come from renderVals() in the script below. -->
 <template id="tpl"><div class="outer" style="--bg: {{ cBg }}; --surface: {{ cSurface }}; --mid: {{ cMid }}; --paper: {{ cPaper }}; --ink: {{ cInk }}; --navy: {{ cNavy }}; --amber: {{ cAmber }}; --lilac: {{ cLilac }}; --soft: {{ cSoft }}; --muted: {{ cMuted }}; --line: {{ cLine }}; --draw: {{ cDraw }}; width: 100%; color: var(--ink); font-family: 'Poppins', system-ui, sans-serif">
 
-<a href="#contact" class="abar" style="display: block; color: var(--ink); text-align: center; padding: 6px 20px; font-size: 13px; text-decoration: none; padding-top: 6px; padding-bottom: 6px">Open to product design roles in Berlin. <span class="ul" style="color: var(--ink)">Get in touch →</span></a>
+<a href="#contact" class="abar" style="display: block; color: var(--ink); text-align: center; padding: 6px 20px; font-size: 13px; text-decoration: none; padding-top: 6px; padding-bottom: 7px">Open to product design roles in Berlin. <span class="ul" style="color: var(--ink)">Get in touch →</span></a>
 
-<header style="background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 40">
-<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 4px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<header style="background: {{ hdrBg }}; position: sticky; top: 0; z-index: 40; transition: background .3s ease">
+<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 4px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-right: 16px; padding-left: 16px">
 <a class="brand" href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); min-height: 44px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" style="fill: var(--navy)"></rect><g class="lring" style="transform-origin: 32px 32px"><circle cx="32" cy="32" r="16" fill="none" style="stroke: var(--lilac)" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="88.53 12.00" transform="rotate(-23.51 32 32)"></circle></g><circle cx="43.3" cy="20.7" r="9.6" style="fill: var(--navy)"></circle><circle cx="43.3" cy="20.7" r="7.5" style="fill: var(--amber)"></circle></svg><span class="mono" style="font-size: 13px; font-weight: 500; letter-spacing: .18em">Amber Shin</span></a>
 <div style="display: flex; align-items: center; gap: 4px">
 <a class="mlink" href="index.html">Work</a><a class="mlink" href="#top" aria-current="page" style="background: rgba(17,19,24,.05)">About</a>
@@ -51,12 +51,12 @@
 </header>
 
 <main id="top" class="frame">
-<section class="ahero" style="padding-bottom: 120px; padding-top: 116px">
-<div class="aside l"><figure class="ph tin" style="left: 0; top: 0; width: 210px; animation-delay: .1s"><img src="{{ ph0.img }}" alt="{{ ph0.title }}" style="aspect-ratio: {{ ph0.ratio }}"><figcaption class="mono">{{ ph0.title }}</figcaption><span class="cap">{{ ph0.caption }}</span></figure><figure class="ph" style="left: 124px; top: 236px; width: 136px; animation-delay: .35s"><img src="{{ ph1.img }}" alt="{{ ph1.title }}" style="aspect-ratio: {{ ph1.ratio }}"><figcaption class="mono">{{ ph1.title }}</figcaption><span class="cap">{{ ph1.caption }}</span></figure><figure class="ph" style="left: 0; top: 496px; width: 154px; animation-delay: .6s"><img src="{{ ph4.img }}" alt="{{ ph4.title }}" style="aspect-ratio: {{ ph4.ratio }}"><figcaption class="mono">{{ ph4.title }}</figcaption><span class="cap">{{ ph4.caption }}</span></figure></div>
+<section class="ahero" style="padding-bottom: 124px; padding-top: 112px">
+<div class="aside l"><figure class="ph tin" style="left: 0; top: 0; width: 210px; animation-delay: .1s"><img src="{{ ph0.img }}" alt="{{ ph0.title }}" style="aspect-ratio: {{ ph0.ratio }}"><figcaption class="mono">{{ ph0.title }}</figcaption><span class="cap">{{ ph0.caption }}</span></figure><figure class="ph" style="left: 124px; top: 220px; width: 136px; animation-delay: .35s"><img src="{{ ph1.img }}" alt="{{ ph1.title }}" style="aspect-ratio: {{ ph1.ratio }}"><figcaption class="mono">{{ ph1.title }}</figcaption><span class="cap">{{ ph1.caption }}</span></figure><figure class="ph" style="left: 0; top: 462px; width: 154px; animation-delay: .6s"><img src="{{ ph4.img }}" alt="{{ ph4.title }}" style="aspect-ratio: {{ ph4.ratio }}"><figcaption class="mono">{{ ph4.title }}</figcaption><span class="cap">{{ ph4.caption }}</span></figure></div>
 <div class="aside r"><figure class="ph" style="right: 0; top: 88px; width: 210px; animation-delay: .25s"><img src="{{ ph2.img }}" alt="{{ ph2.title }}" style="aspect-ratio: {{ ph2.ratio }}"><figcaption class="mono">{{ ph2.title }}</figcaption><span class="cap">{{ ph2.caption }}</span></figure><figure class="ph" style="right: 64px; top: 404px; width: 140px; animation-delay: .5s"><img src="{{ ph3.img }}" alt="{{ ph3.title }}" style="aspect-ratio: {{ ph3.ratio }}"><figcaption class="mono">{{ ph3.title }}</figcaption><span class="cap">{{ ph3.caption }}</span></figure></div>
 <div style="position: relative; max-width: 820px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 32px">
 <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 16px; color: var(--muted)"><span><img src="assets/v4/images/emoji-wave.png" alt="" width="22" height="22" style="display: inline-block; width: 22px; height: 22px; vertical-align: -5px; margin-right: 8px">Hi, I’m Eunhye. <em style="font-style: italic">Call me <span class="hl" style="color: var(--ink)">Amber</span>.</em></span></span>
-<h1 class="d" style="margin: 0; font-size: clamp(38px, 4.4vw, 64px); line-height: 1.06; letter-spacing: -0.04em; font-weight: 300; font-family: Poppins, sans-serif"><font color="#8f8e85">Founding Designer<br></font>stayed as a shareholder,<br><span style="color: var(--soft)">led product </span>from 0 to 1<span style="color: var(--soft)">.</span></h1>
+<h1 class="d" style="margin: 0; font-size: clamp(38px, 4.4vw, 54px); line-height: 1.06; letter-spacing: -0.04em; font-weight: 300; font-family: Poppins, sans-serif"><font color="#8f8e85">Founding Designer<br></font>stayed as a shareholder,<br><span style="color: var(--soft)">led product </span>from 0 to 1<span style="color: var(--soft)">.</span></h1>
 <div data-dc-group="" style="box-sizing: border-box; display: flex; flex-direction: column; gap: 64px; justify-content: normal; align-items: center"><p style="margin: 0; max-width: 620px; font-size: 17px; line-height: 1.5; color: var(--muted); font-weight: 300; width: 620px">A generalist who does well in ambiguity. I prototype fast in code with AI, and keep human judgment for strategy and what to build first.</p><div class="facts"><span><i style="background: var(--amber)"></i>Based in Berlin</span><span><i style="background: var(--navy)"></i>Designing since 2018</span></div></div>
 
 </div>
@@ -64,17 +64,17 @@
 </section>
 <div class="hatch" aria-hidden="true"></div>
 <section id="strengths" class="asec xm">
-<div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(30px, 2.9vw, 40px); line-height: 1.08"><span style="color: var(--soft)">How I think.</span><br>Top 5 CliftonStrengths.</h2><a class="alink" href="assets/images/strengths-report.png" onClick="{{ openReport }}">View full report <span aria-hidden="true">↗</span></a></div>
+<div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.08"><span style="color: var(--soft)">How I think.</span><br>Top 5 CliftonStrengths.</h2><a class="alink" href="assets/images/strengths-report.png" onClick="{{ openReport }}">View full report <span aria-hidden="true">↗</span></a></div>
 <div class="wbox grid5"><sc-for list="{{ strengths }}" as="s" hint-placeholder-count="5"><div class="cell"><span class="mono cnum">{{ s.num }}</span><h3 class="ctitle sans"><span class="{{ s.cls }}">{{ s.name }}</span></h3><p class="ctext">{{ s.desc }}</p></div></sc-for></div>
 </section>
 <div class="hatch" aria-hidden="true"></div>
 <section id="skills" class="asec xm">
-<div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(30px, 2.9vw, 40px); line-height: 1.08"><span style="color: var(--soft)">What I bring.</span></h2><div class="sdeco" aria-hidden="true"><i style="right: 46px; bottom: 32px; background: var(--amber)"></i><i style="right: 102px; bottom: 74px; background: var(--lilac)"></i><i style="right: 4px; bottom: 88px; background: var(--navy)"></i></div></div>
+<div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.08"><span style="color: var(--soft)">What I bring.</span></h2><div class="sdeco" aria-hidden="true"><i style="right: 46px; bottom: 32px; background: var(--amber)"></i><i style="right: 102px; bottom: 74px; background: var(--lilac)"></i><i style="right: 4px; bottom: 88px; background: var(--navy)"></i></div></div>
 <div class="wbox grid3"><sc-for list="{{ skills }}" as="g" hint-placeholder-count="3"><div class="cell" style="gap: 22px; padding-top: 36px; padding-bottom: 40px"><h3 class="ctitle sans">{{ g.name }}</h3><ul class="blist"><sc-for list="{{ g.items }}" as="it" hint-placeholder-count="4"><li><span>{{ it.a }}<span class="{{ it.cls }}" style="color: var(--ink)">{{ it.h }}</span>{{ it.b }}</span></li></sc-for></ul></div></sc-for></div>
 </section>
 <div class="hatch" aria-hidden="true"></div>
 <section id="career" class="asec xm">
-<div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(30px, 2.9vw, 40px); line-height: 1.08"><span style="color: var(--soft)">Where I’ve worked.</span></h2></div>
+<div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.08"><span style="color: var(--soft)">Where I’ve worked.</span></h2></div>
 <div class="wbox">
 <div class="crow hd mono" aria-hidden="true" style="font-size: 11px; color: var(--soft)"><span>Period</span><span>Project</span><span>My role</span><span>Type</span></div>
 <sc-for list="{{ career }}" as="c" hint-placeholder-count="7"><div class="crow"><span style="font-size: 14px; color: var(--muted)">{{ c.date }}</span><div style="display: flex; flex-direction: column; gap: 4px"><span class="sans" style="font-size: 17px; font-weight: 500">{{ c.org }}</span><span style="font-size: 14px; color: var(--muted)">{{ c.project }}</span></div><span style="font-size: 15px; color: var(--ink)">{{ c.role }}</span><span class="chip">{{ c.type }}</span></div></sc-for>
@@ -82,7 +82,7 @@
 </section>
 <div class="hatch" aria-hidden="true"></div>
 <section id="background" class="asec xm">
-<div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(30px, 2.9vw, 40px); line-height: 1.08"><span style="color: var(--soft)">Background.</span></h2></div>
+<div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.08"><span style="color: var(--soft)">Background.</span></h2></div>
 <div class="wbox">
 <div class="grid2"><div class="cell" style="gap: 28px; padding: 36px 32px 40px"><span class="mono" style="font-size: 11px; color: var(--soft)">Education</span><div class="erow"><div class="elogo" aria-hidden="true"><img src="assets/v3/images/logo-ewha.png" alt="" style="width: 34px; height: 34px; object-fit: contain; display: block"></div><div style="display: flex; flex-direction: column; gap: 6px"><span class="sans" style="font-size: 17px; font-weight: 500">Ewha Womans University</span><span style="font-size: 14px; color: var(--muted)">College of Fine Arts · BFA, Fiber Arts</span><span style="font-size: 13px; color: var(--soft)">Mar 2011 – Aug 2016</span></div></div><div class="erow"><div class="elogo" aria-hidden="true"><img src="assets/v3/images/logo-kah.png" alt="" style="width: 34px; height: 34px; object-fit: contain; display: block"></div><div style="display: flex; flex-direction: column; gap: 6px"><span class="sans" style="font-size: 17px; font-weight: 500">Korea Animation High School</span><span style="font-size: 14px; color: var(--muted)">Department of Animation</span><span style="font-size: 13px; color: var(--soft)">Mar 2008 – Feb 2011</span></div></div></div><div class="cell" style="gap: 28px; padding: 36px 32px 40px"><span class="mono" style="font-size: 11px; color: var(--soft)">Certification</span><div class="erow"><div class="elogo" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" style="stroke: var(--ink)" stroke-width="1.2"><circle cx="9" cy="9" r="5.5" style="fill: var(--amber)" fill-opacity="0.45"></circle><circle cx="15" cy="9" r="5.5" style="fill: var(--lilac)" fill-opacity="0.55"></circle><circle cx="12" cy="14.5" r="5.5" style="fill: var(--navy)" fill-opacity="0.25"></circle></svg></div><div style="display: flex; flex-direction: column; gap: 6px"><span class="sans" style="font-size: 17px; font-weight: 500">Colorist Engineer</span><span style="font-size: 14px; color: var(--muted)">National Technical Qualification · HRD Service of Korea</span><span style="font-size: 13px; color: var(--soft)">May 2016</span></div></div></div></div>
 <div style="border-top: 1px solid var(--line); padding: 36px 32px 40px"><span class="mono" style="font-size: 11px; color: var(--soft)">Toolkit</span><div class="grid2" style="column-gap: 64px; margin-top: 12px"><sc-for list="{{ tools }}" as="t" hint-placeholder-count="5"><div class="trow"><span style="font-size: 13px; color: var(--soft)">{{ t.cat }}</span><span style="font-size: 15px"><span style="font-weight: 500">{{ t.name }}</span> <span style="color: var(--muted)">· {{ t.note }}</span></span></div></sc-for></div></div>
@@ -123,12 +123,14 @@
 class Component extends DCLogic {
   constructor(props) { super(props); this.state = { cOpen: false, time: '--:--', lb: null }; }
   componentDidMount() {
+    this._onScr = () => { const sc = (window.scrollY || 0) > 8; if (sc !== !!this.state.scrolled) this.setState({ scrolled: sc }); };
+    window.addEventListener('scroll', this._onScr, { passive: true }); this._onScr();
     this._onKey = (e) => { if (e.key === 'Escape') this.setState({ lb: null, cOpen: false }); };
     window.addEventListener('keydown', this._onKey);
     const tick = () => { try { this.setState({ time: new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin' }).format(new Date()) }); } catch (e) {} };
     tick(); this._clk = setInterval(tick, 30000);
   }
-  componentWillUnmount() { clearInterval(this._clk); window.removeEventListener('keydown', this._onKey); }
+  componentWillUnmount() { window.removeEventListener('scroll', this._onScr); clearInterval(this._clk); window.removeEventListener('keydown', this._onKey); }
   renderVals() {
     const photos = [
       { num: '01', ratio: '985 / 720', img: 'assets/v3/images/about-01.jpg', alt: 'Seoul to Berlin', caption: 'Born in Seoul, now making things in Berlin.' },
@@ -181,6 +183,7 @@ class Component extends DCLogic {
       cRot: this.state.cOpen ? '180deg' : '0deg',
       toggleC: () => this.setState({ cOpen: !this.state.cOpen }),
       time: this.state.time,
+      hdrBg: this.state.scrolled ? 'var(--surface)' : 'transparent',
       cBg: this.props.cBg ?? '#fbfaf6',
       cMid: this.props.cMid ?? '#fdfcf9',
       cSurface: this.props.cSurface ?? '#FFFFFF',
