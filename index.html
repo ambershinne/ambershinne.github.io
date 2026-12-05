@@ -69,7 +69,7 @@
 </header>
 
 <main id="top" class="frame">
-<section style="position: relative; overflow: hidden; background: var(--bg); padding: 120px 32px 132px; padding-top: 104px; padding-bottom: 132px">
+<section style="position: relative; overflow: hidden; background: var(--bg); padding: 120px 32px 132px; padding-top: 120px; padding-bottom: 140px">
 <div class="side hs hsl" aria-hidden="true" style="position: absolute; left: max(-64px, calc(50% - 960px)); top: 56px; width: 460px; height: 640px">
 <figure class="hfig" style="left: 0; top: 0; width: 350px">
 <figcaption class="mono hlab"><span>Fig. A</span><span>B2B SaaS</span></figcaption>
@@ -146,7 +146,7 @@
 </div>
 <div style="position: relative; max-width: 860px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 32px">
 <span style="display: inline-flex; align-items: center; gap: 10px; font-size: 16px; color: var(--muted); text-align: center"><img src="assets/v4/images/emoji-technologist.png" alt="" width="22" height="22" style="display: block; width: 22px; height: 22px">Product designer · Berlin</span>
-<h1 class="d" style="margin: 0; font-size: clamp(40px, 5.2vw, 58px); line-height: 0.99; letter-spacing: -0.04em; font-weight: 300; font-family: Poppins, sans-serif"><span style="color: var(--soft)">I design for what’s</span><br><span style="color: var(--soft)">used </span><span class="fillx">once</span><br><span style="color: var(--soft)">and used </span><span class="filly">all day</span><span style="color: var(--soft)">.</span></h1>
+<h1 class="d" style="margin: 0; font-size: clamp(40px, 5.2vw, 61px); line-height: 1; letter-spacing: -0.04em; font-weight: 300; font-family: Poppins, sans-serif"><span style="color: var(--soft)">I design for what’s</span><br><span style="color: var(--soft)">used </span><span class="fillx">once</span><br><span style="color: var(--soft)">and used </span><span class="filly">all day</span><span style="color: var(--soft)">.</span></h1>
 <p style="margin: 0; max-width: 560px; font-size: 16px; line-height: 1.5; color: var(--muted); font-weight: 300; font-style: normal; width: 560px">Across B2B SaaS, mobile UI and AI prototyping, from back-office tools to the landing page that makes the first impression.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px">
 <a class="btn" href="#work" style="background: var(--ink); color: #FFFFFF; font-size: 15px">Selected work</a>
@@ -157,7 +157,7 @@
 
 
 <div class="hatch" aria-hidden="true"></div>
-<section id="work" class="xm" onMouseEnter="{{ pause }}" onMouseLeave="{{ resume }}" style="max-width: 1360px; margin: 0 auto; padding: 104px 32px 96px; padding-top: 88px">
+<section id="work" class="xm" onPointerEnter="{{ pause }}" onPointerLeave="{{ resume }}" style="max-width: 1360px; margin: 0 auto; padding: 104px 32px 96px; padding-top: 88px">
 <div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.1"><span style="color: var(--soft)">Selected work.</span><br>From deep systems to first glances.</h2><div class="sdeco" aria-hidden="true"><i style="right: 46px; bottom: 32px; background: var(--amber)"></i><i style="right: 102px; bottom: 74px; background: var(--lilac)"></i><i style="right: 4px; bottom: 88px; background: var(--navy)"></i></div></div>
 <div class="wbox">
 <div class="tabs" role="tablist">
@@ -283,7 +283,7 @@
 </section>
 
 <div class="hatch" aria-hidden="true"></div>
-<section id="gallery" class="xm" onMouseEnter="{{ gPause }}" onMouseLeave="{{ gResume }}" style="max-width: 1360px; margin: 0 auto; padding: 104px 32px 96px; padding-top: 88px; padding-bottom: 104px">
+<section id="gallery" class="xm" onPointerEnter="{{ gPause }}" onPointerLeave="{{ gResume }}" style="max-width: 1360px; margin: 0 auto; padding: 104px 32px 96px; padding-top: 88px; padding-bottom: 104px">
 <div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.1"><span style="color: var(--soft)">Beyond the case studies.</span><br>Smaller things, made well.</h2><div class="sdeco" aria-hidden="true"><i style="right: 46px; bottom: 32px; background: var(--amber)"></i><i style="right: 102px; bottom: 74px; background: var(--lilac)"></i><i style="right: 4px; bottom: 88px; background: var(--navy)"></i></div></div>
 <div class="wbox gbox">
 <div class="tabs" role="tablist">
@@ -355,7 +355,11 @@ class Component extends DCLogic {
     if (location.hash && location.hash.length > 1) { const id = decodeURIComponent(location.hash.slice(1)); requestAnimationFrame(() => requestAnimationFrame(() => goTo(id))); setTimeout(() => goTo(id), 300); }
     this._onHashClick = (e) => { const a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return; const id = a.getAttribute('href').slice(1); if (!id || id === 'top' || id === 'contact') return; if (goTo(id, true)) { e.preventDefault(); history.replaceState(null, '', '#' + id); } };
     document.addEventListener('click', this._onHashClick);
-    this._onScr = () => { const sc = (window.scrollY || 0) > 8; if (sc !== !!this.state.scrolled) this.setState({ scrolled: sc }); };
+    this._onScr = () => { const sc = (window.scrollY || 0) > 8; if (sc !== !!this.state.scrolled) this.setState({ scrolled: sc }); this._hoverCheck(); };
+    this._mx = -1; this._my = -1;
+    this._onMove = (e) => { this._mx = e.clientX; this._my = e.clientY; };
+    window.addEventListener('mousemove', this._onMove, { passive: true });
+    this._hoverCheck = () => { if (!this.state.paused && !this.state.gpaused) return; const el = this._mx < 0 ? null : document.elementFromPoint(this._mx, this._my); const w = document.getElementById('work'), g = document.getElementById('gallery'); const upd = {}; if (this.state.paused && !(el && w && w.contains(el))) upd.paused = false; if (this.state.gpaused && !(el && g && g.contains(el))) upd.gpaused = false; if (Object.keys(upd).length) this.setState(upd); };
     window.addEventListener('scroll', this._onScr, { passive: true }); this._onScr();
     const tick = () => { try { this.setState({ time: new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin' }).format(new Date()) }); } catch (e) {} };
     tick(); this._clk = setInterval(tick, 30000);
@@ -406,9 +410,9 @@ class Component extends DCLogic {
       toggleC: () => this.setState({ cOpen: !this.state.cOpen }),
       bpClass: this.state.bp,
       setBp: (el) => this.setBp(el),
-      pause: () => this.setState({ paused: true }),
+      pause: (e) => { if (e && e.pointerType && e.pointerType !== 'mouse') return; this.setState({ paused: true }); },
       resume: () => this.setState({ paused: false }),
-      gPause: () => this.setState({ gpaused: true }),
+      gPause: (e) => { if (e && e.pointerType && e.pointerType !== 'mouse') return; this.setState({ gpaused: true }); },
       gResume: () => this.setState({ gpaused: false })
     };
   }
