@@ -157,7 +157,7 @@
 
 
 <div class="hatch" aria-hidden="true"></div>
-<section id="work" class="xm" onPointerEnter="{{ pause }}" onPointerLeave="{{ resume }}" style="max-width: 1360px; margin: 0 auto; padding: 104px 32px 96px; padding-top: 88px">
+<section id="work" class="xm" style="max-width: 1360px; margin: 0 auto; padding: 104px 32px 96px; padding-top: 88px">
 <div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.1"><span style="color: var(--soft)">Selected work.</span><br>From deep systems to first glances.</h2><div class="sdeco" aria-hidden="true"><i style="right: 46px; bottom: 32px; background: var(--amber)"></i><i style="right: 102px; bottom: 74px; background: var(--lilac)"></i><i style="right: 4px; bottom: 88px; background: var(--navy)"></i></div></div>
 <div class="wbox">
 <div class="tabs" role="tablist">
@@ -283,7 +283,7 @@
 </section>
 
 <div class="hatch" aria-hidden="true"></div>
-<section id="gallery" class="xm" onPointerEnter="{{ gPause }}" onPointerLeave="{{ gResume }}" style="max-width: 1360px; margin: 0 auto; padding: 104px 32px 96px; padding-top: 88px; padding-bottom: 104px">
+<section id="gallery" class="xm" style="max-width: 1360px; margin: 0 auto; padding: 104px 32px 96px; padding-top: 88px; padding-bottom: 104px">
 <div class="shead"><h2 class="d" style="margin: 0; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.1"><span style="color: var(--soft)">Beyond the case studies.</span><br>Smaller things, made well.</h2><div class="sdeco" aria-hidden="true"><i style="right: 46px; bottom: 32px; background: var(--amber)"></i><i style="right: 102px; bottom: 74px; background: var(--lilac)"></i><i style="right: 4px; bottom: 88px; background: var(--navy)"></i></div></div>
 <div class="wbox gbox">
 <div class="tabs" role="tablist">
@@ -357,8 +357,12 @@ class Component extends DCLogic {
     document.addEventListener('click', this._onHashClick);
     this._onScr = () => { const sc = (window.scrollY || 0) > 8; if (sc !== !!this.state.scrolled) this.setState({ scrolled: sc }); this._hoverCheck(); };
     this._mx = -1; this._my = -1;
-    this._onMove = (e) => { this._mx = e.clientX; this._my = e.clientY; };
-    window.addEventListener('mousemove', this._onMove, { passive: true });
+    this._onMove = (e) => { if (e.pointerType && e.pointerType !== 'mouse') return; this._mx = e.clientX; this._my = e.clientY; this._hoverSet(e.target); };
+    this._hoverSet = (t) => { const inW = !!(t && t.closest && t.closest('#work')); const inG = !!(t && t.closest && t.closest('#gallery')); if (inW !== !!this.state.paused || inG !== !!this.state.gpaused) this.setState({ paused: inW, gpaused: inG }); };
+    this._onOut = (e) => { if (!e.relatedTarget) this.setState({ paused: false, gpaused: false }); };
+    document.addEventListener('pointermove', this._onMove, { passive: true });
+    document.addEventListener('mouseout', this._onOut);
+    window.addEventListener('blur', () => this.setState({ paused: false, gpaused: false }));
     this._hoverCheck = () => { if (!this.state.paused && !this.state.gpaused) return; const el = this._mx < 0 ? null : document.elementFromPoint(this._mx, this._my); const w = document.getElementById('work'), g = document.getElementById('gallery'); const upd = {}; if (this.state.paused && !(el && w && w.contains(el))) upd.paused = false; if (this.state.gpaused && !(el && g && g.contains(el))) upd.gpaused = false; if (Object.keys(upd).length) this.setState(upd); };
     window.addEventListener('scroll', this._onScr, { passive: true }); this._onScr();
     const tick = () => { try { this.setState({ time: new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin' }).format(new Date()) }); } catch (e) {} };
