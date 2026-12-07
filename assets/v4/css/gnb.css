@@ -21,7 +21,7 @@
   --gnb-bg-scrolled:#FFFFFF;
 }
 @media (max-width:640px){
-  :root{--gnb-logo:18px;--gnb-brand-font:10px;--gnb-brand-track:.12em;--gnb-font:14px;--gnb-btn-px:9px}
+  :root{--gnb-px:12px;--gnb-logo:18px;--gnb-brand-font:10px;--gnb-brand-track:.12em;--gnb-font:14px;--gnb-btn-px:9px}
 }
 
 /* bar */

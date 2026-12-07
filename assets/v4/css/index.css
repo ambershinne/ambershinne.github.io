@@ -83,7 +83,7 @@ h2.d{font-family:'Poppins',system-ui,sans-serif;font-weight:300;font-variation-s
 .fnoise{position:relative;overflow:hidden;background:radial-gradient(55% 90% at 100% 0%,color-mix(in srgb,var(--lilac) 16%,transparent),transparent 70%),radial-gradient(45% 80% at 0% 100%,color-mix(in srgb,var(--amber) 11%,transparent),transparent 70%),var(--ink) !important}.fnoise::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27180%27 height=%27180%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.9%27 numOctaves=%272%27 stitchTiles=%27stitch%27/%3E%3C/filter%3E%3Crect width=%27100%25%27 height=%27100%25%27 filter=%27url(%23n)%27/%3E%3C/svg%3E")}.fnoise>*{position:relative}
 
 @media (max-width:640px){
-header nav{padding-left:16px !important;padding-right:16px !important}
+header nav{padding-left:12px !important;padding-right:12px !important}
 header nav>a span.mono{font-size:11px !important;letter-spacing:.12em !important;white-space:nowrap}
 header .mlink,header .gbtn{padding:7px 9px;font-size:14px}
 .abar{font-size:12px !important;padding-left:16px !important;padding-right:16px !important}
