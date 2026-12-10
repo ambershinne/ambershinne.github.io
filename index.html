@@ -352,8 +352,13 @@ class Component extends DCLogic {
   }
   componentDidMount() {
     const goTo = (id, smooth) => { const el = document.getElementById(id); if (!el) return false; const t = el.querySelector('h2') || el; const hdr = document.querySelector('header'); const off = (hdr ? hdr.offsetHeight : 56) + 6; window.scrollTo({ top: Math.max(0, t.getBoundingClientRect().top + window.scrollY - off), behavior: smooth ? 'smooth' : 'auto' }); return true; };
-    if (location.hash && location.hash.length > 1) { const id = decodeURIComponent(location.hash.slice(1)); requestAnimationFrame(() => requestAnimationFrame(() => goTo(id))); setTimeout(() => goTo(id), 300); }
-    this._onHashClick = (e) => { const a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return; const id = a.getAttribute('href').slice(1); if (!id || id === 'top' || id === 'contact') return; if (goTo(id, true)) { e.preventDefault(); history.replaceState(null, '', '#' + id); } };
+    const nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    const isReload = !!(nav && nav.type === 'reload');
+    const clearHash = () => { if (location.hash) history.replaceState(null, '', location.pathname + location.search); };
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if (isReload) { clearHash(); window.scrollTo(0, 0); }
+    else if (location.hash && location.hash.length > 1) { const id = decodeURIComponent(location.hash.slice(1)); requestAnimationFrame(() => requestAnimationFrame(() => goTo(id))); setTimeout(() => { goTo(id); clearHash(); }, 300); }
+    this._onHashClick = (e) => { const a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return; const id = a.getAttribute('href').slice(1); if (id === 'top') { e.preventDefault(); clearHash(); window.scrollTo({ top: 0, behavior: 'smooth' }); return; } if (!id || id === 'contact') return; if (goTo(id, true)) { e.preventDefault(); clearHash(); } };
     document.addEventListener('click', this._onHashClick);
     this._onScr = () => { const sc = (window.scrollY || 0) > 8; if (sc !== !!this.state.scrolled) this.setState({ scrolled: sc }); this._hoverCheck(); };
     this._mx = -1; this._my = -1;
